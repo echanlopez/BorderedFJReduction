@@ -15,7 +15,7 @@ Matrix bordering structure of the Faddeev-Jackiw algorithm: kernel reduction, sy
 >
 > Each consistency step of the Barcelos–Neto–Wotzasek algorithm is realized as a bordering of the pre-symplectic matrix. Because the pre-symplectic form is singular by hypothesis, the regularity of the resulting extended matrix is decided not by any inverse of that matrix, but by the **reduction to its null space**: the *reduced pairing* $\Gamma = N^{\top} B$, built from the pairing of the constraint gradients with a basis $N$ of $\ker(f^{(0)})$, controls termination through an exact determinant factorization.
 >
-> **New in 0.2.0: from null modes to gauge generators.** When the bordered matrix does not become regular, its residual kernel is routinely read as the space of gauge generators. That reading is not correct. Version 0.2.0 implements the theory that decides what the kernel does encode: it decomposes the kernel exactly, separates the first-class combinations from the null directions tangent to the constraint surface, and accepts a null mode as a gauge generator only when its **two-step gauge chain** $\delta\xi = \rho\,u_0 + \dot\rho\,u_1$ closes.
+> **New in 0.2.0: from null modes to gauge generators.** When the bordered matrix does not become regular, its residual kernel is routinely read as the space of gauge generators. That reading is not correct. Version 0.2.0 implements the theory that decides what the kernel does encode: it decomposes the kernel exactly, separates the first-class combinations from the null directions tangent to the constraint surface, and accepts a null mode as a gauge generator only when its **two-step gauge chain** $\delta\xi = \rho\thinspace u_0 + \dot\rho\thinspace u_1$ closes.
 >
 > **Project status:** *Published.* The reduction engine corresponds to the article **"Matrix bordering structure of the Faddeev–Jackiw algorithm: kernel reduction and symbolic automation"**, E. Chan–López, A. Martín–Ruiz, J. M. Cabrera and J. M. Paulin Fuentes, *The European Physical Journal Plus* **141**, 932 (2026), published open access on 14 August 2026, [doi:10.1140/epjp/s13360-026-08146-x](https://doi.org/10.1140/epjp/s13360-026-08146-x) (preprint [arXiv:2602.12114](https://arxiv.org/abs/2602.12114)). The gauge-chain layer of version 0.2.0 implements E. Chan–López, **"From Null Modes to Gauge Generators: A Bordered Faddeev–Jackiw Theory of Constraint Chains"**, [arXiv:2609.27966](https://arxiv.org/abs/2609.27966). The paclet has 15 documented functions, a guide page, release notes and a test suite of 28 verification tests.
 
@@ -25,7 +25,7 @@ ___
 
 <p align="center"> <img src="docs/gauge_vs_obstructed.png" alt="Four masses on a square: springs on the masses (gauge) and springs on the corners (obstructed)" width="900"/> </p>
 
-**Two systems that only the gauge chain tells apart.** Both arrangements of Brown's four masses have the same kinetic form, the same reduced pairing $\Gamma$, the same bracket matrix $M$ and the same null mode. Along that mode the potential $V(\rho)$ is constant when the springs hang from the masses, so the mode is a gauge direction for every stiffness $k$. When the springs hang from the corners the energy grows with $\rho$, the chain is obstructed by the class $k\,(y_1 - y_2 + y_3 - y_4)$, and the symmetry reappears only on the stratum $k = 0$. The color of the rods is the energy. `GaugeChainAnalysis` and `StratifiedGaugeAnalysis` reproduce both verdicts.
+**Two systems that only the gauge chain tells apart.** Both arrangements of Brown's four masses have the same kinetic form, the same reduced pairing $\Gamma$, the same bracket matrix $M$ and the same null mode. Along that mode the potential $V(\rho)$ is constant when the springs hang from the masses, so the mode is a gauge direction for every stiffness $k$. When the springs hang from the corners the energy grows with $\rho$, the chain is obstructed by the class $k\thinspace (y_1 - y_2 + y_3 - y_4)$, and the symmetry reappears only on the stratum $k = 0$. The color of the rods is the energy. `GaugeChainAnalysis` and `StratifiedGaugeAnalysis` reproduce both verdicts.
 
 ___
 
@@ -41,11 +41,10 @@ The engine returns an opaque symbolic object encapsulating the complete symplect
 
 ### Mathematical Foundation
 
-For a first-order Lagrangian $L = a_i(\xi)\,\dot\xi^{\,i} - V(\xi)$ with singular pre-symplectic two-form $f^{(0)}_{ij} = \partial_i a_j - \partial_j a_i$, each iteration of the Barcelos–Neto–Wotzasek algorithm produces an antisymmetric **bordered** matrix
+For a first-order Lagrangian $L = a_i(\xi)\thinspace \dot\xi^{\thinspace i} - V(\xi)$ with singular pre-symplectic two-form $f^{(0)}_{ij} = \partial_i a_j - \partial_j a_i$, each iteration of the Barcelos–Neto–Wotzasek algorithm produces an antisymmetric **bordered** matrix
 
 $$
-f^{(m)} = \begin{pmatrix} f^{(0)} & B \\ -B^{\top} & 0 \end{pmatrix},
-\qquad B_{j\alpha} = \frac{\partial \Omega_\alpha}{\partial \xi^{j}},
+f^{(m)} = \begin{pmatrix} f^{(0)} & B \cr -B^{\top} & 0 \end{pmatrix}, \qquad B_{j\alpha} = \frac{\partial \Omega_\alpha}{\partial \xi^{j}},
 $$
 
 where the bordering block $B$ collects the gradients of the consistency constraints $\Omega_\alpha$. Since $f^{(0)}$ is singular, any determinantal identity that presupposes an invertible anchor is unavailable; regularity is instead controlled by how $B$ couples to $\ker(f^{(0)})$.
@@ -53,13 +52,13 @@ where the bordering block $B$ collects the gradients of the consistency constrai
 Let the columns of $N \in \mathbb{R}^{n\times d}$ be an orthonormal basis of $\ker(f^{(0)})$ and define the **reduced pairing**
 
 $$
-\Gamma = N^{\top} B \in \mathbb{R}^{d\times k}, \qquad \Gamma_{a\alpha} = N_a^{\,i}\,\partial_i \Omega_\alpha .
+\Gamma = N^{\top} B \in \mathbb{R}^{d\times k}, \qquad \Gamma_{a\alpha} = N_a^{\thinspace i}\thinspace \partial_i \Omega_\alpha .
 $$
 
 Eliminating the invertible symplectic core of $f^{(0)}$ by an orthogonal congruence yields the **exact determinant factorization**
 
 $$
-\det\big(f^{(m)}\big) = \Big(\prod_{\ell} \mu_\ell^{2}\Big)\,\det(\Gamma)^2, \qquad \mu_\ell > 0,
+\det\big(f^{(m)}\big) = \Big(\prod_{\ell} \mu_\ell^{2}\Big)\thinspace \det(\Gamma)^2, \qquad \mu_\ell > 0,
 $$
 
 where the $\mu_\ell$ are the Pfaffian factors of the nonsingular block of $f^{(0)}$. Because the prefactor is strictly positive, for $k = d$ the extended matrix is regular **if and only if** $\det(\Gamma) \neq 0$.
@@ -67,9 +66,7 @@ where the $\mu_\ell$ are the Pfaffian factors of the nonsingular block of $f^{(0
 **What $\Gamma$ is.** $\Gamma$ is the **primary–secondary block** of the reduced Dirac matrix, not the constraint bracket matrix. With the bracket matrix $M = B^{\top} f^{+} B$ of the generated constraints, relative to a choice of second-class splitting,
 
 $$
-C = \begin{pmatrix} 0 & -\Gamma \\ \Gamma^{\top} & M \end{pmatrix},
-\qquad \operatorname{Pf}(C) = (-1)^{d(d+1)/2}\det\Gamma,
-\qquad \det C = \det(\Gamma)^2 ,
+C = \begin{pmatrix} 0 & -\Gamma \cr \Gamma^{\top} & M \end{pmatrix}, \qquad \mathrm{Pf}(C) = (-1)^{d(d+1)/2}\det\Gamma, \qquad \det C = \det(\Gamma)^2 ,
 $$
 
 independently of $M$. This explains the factorization: the bordered determinant is the determinant of the reduced Dirac matrix times a positive factor. What bordering does not compute is the block $M$, and that is exactly the block the first-class analysis needs.
@@ -77,8 +74,7 @@ independently of $M$. This explains the factorization: the bordered determinant 
 **The residual kernel.** Writing $\Pi$ for the orthogonal projector onto $\ker\Gamma$,
 
 $$
-\dim\ker f^{(m)} = \underbrace{\dim\ker\Gamma^{\top}}_{\text{null directions tangent to }\Sigma}
-+ \underbrace{\dim\ker\Gamma - \operatorname{rank}(\Pi M \Pi)}_{\text{first-class combinations}} .
+\dim\ker f^{(m)} = \underbrace{\dim\ker\Gamma^{\top}}_{\text{null directions tangent to }\Sigma} + \underbrace{\dim\ker\Gamma - \mathrm{rank}(\Pi M \Pi)}_{\text{first-class combinations}} .
 $$
 
 Only the second summand produces gauge candidates, and only the compression $\Pi M \Pi$, not $M$ itself, is independent of the splitting.
@@ -86,10 +82,10 @@ Only the second summand produces gauge candidates, and only the compression $\Pi
 **Gauge chains.** A null mode $u_1 \in \ker f^{(0)}$ with nonvanishing multiplier block is not a gauge generator but the first link of a chain
 
 $$
-\delta\xi = \rho(t)\,u_0(\xi) + \dot\rho(t)\,u_1(\xi), \qquad f^{(0)} u_0 = \nabla\Phi_{u_1},
+\delta\xi = \rho(t)\thinspace u_0(\xi) + \dot\rho(t)\thinspace u_1(\xi), \qquad f^{(0)} u_0 = \nabla\Phi_{u_1},
 $$
 
-and the chain closes into an exact symmetry of the action **if and only if** the class $[\,u_0\cdot\nabla V\,]$ vanishes in the effective ring modulo the constraint ideal. Membership of the contractions in the constraint ideal, which is the criterion on which the iteration halts, is necessary but not sufficient.
+and the chain closes into an exact symmetry of the action **if and only if** the class $[u_0\cdot\nabla V]$ vanishes in the effective ring modulo the constraint ideal. Membership of the contractions in the constraint ideal, which is the criterion on which the iteration halts, is necessary but not sufficient.
 
 The package automates the corresponding workflow:
 
@@ -437,7 +433,7 @@ ___
 - *Gauge-candidate halt:* `"GaugeCandidateBranch"`, `"GaugeCandidateReason"`, `"GaugeCandidateMethod"`, `"KernelDimension"`, `"CandidateMultiplicity"`, `"GaugeAnalysis"`
 - *Inconsistent halt:* `"InconsistencyWitness"`
 
-The convention of the gauge-chain layer is $f^{(m)} = \begin{pmatrix} f^{(0)} & B \\ -B^{\top} & 0\end{pmatrix}$; the reduction engine borders with the opposite sign of the multiplier block, which changes no rank, kernel dimension or determinant.
+The convention of the gauge-chain layer is $f^{(m)} = \begin{pmatrix} f^{(0)} & B \cr -B^{\top} & 0\end{pmatrix}$; the reduction engine borders with the opposite sign of the multiplier block, which changes no rank, kernel dimension or determinant.
 
 ___
 
