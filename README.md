@@ -433,7 +433,13 @@ ___
 - *Gauge-candidate halt:* `"GaugeCandidateBranch"`, `"GaugeCandidateReason"`, `"GaugeCandidateMethod"`, `"KernelDimension"`, `"CandidateMultiplicity"`, `"GaugeAnalysis"`
 - *Inconsistent halt:* `"InconsistencyWitness"`
 
-The convention of the gauge-chain layer is $f^{(m)} = \begin{pmatrix} f^{(0)} & B \cr -B^{\top} & 0\end{pmatrix}$; the reduction engine borders with the opposite sign of the multiplier block, which changes no rank, kernel dimension or determinant.
+The convention of the gauge-chain layer is
+
+$$
+f^{(m)} = \begin{pmatrix} f^{(0)} & B \cr -B^{\top} & 0 \end{pmatrix}.
+$$
+
+The reduction engine borders with the opposite sign of the multiplier block, which changes no rank, kernel dimension or determinant.
 
 ___
 
