@@ -1,0 +1,46 @@
+Notebook[{Cell[CellGroupData[{Cell["BorderedFJReduction Release Notes", 
+      "Title"], Cell["This page records the changes between consecutive \
+versions of the paclet. The source code, the change log and the archived \
+releases are also available in the GitHub repository and on Zenodo.", 
+      "Text"], Cell[CellGroupData[{Cell["Version 0.2.0 (December 2026)", 
+         "Section"], Cell["Gauge-chain layer, based on E. Chan-L\[OAcute]pez, \
+From Null Modes to Gauge Generators (arXiv:2609.27966). A null mode of the \
+bordered matrix is no longer read as a gauge generator: it is accepted only \
+when its two-step chain closes.", "Text"], Cell["New functions \
+FaddeevJackiwLagrangian, BorderedKernelStructure, ReducedConstraintMatrix, \
+FirstClassCombinations, GaugeChainAnalysis, NullModeClassification, \
+ParameterStrata, StratifiedGaugeAnalysis, CanonicalCharge, WeaklyEqualQ and \
+ConstraintIdealEqualQ.", "Item"], Cell["BorderedFJMatrix stores the original \
+one-form, potential and presymplectic matrix, and decides the gauge character \
+of a candidate halt under the new property \"GaugeVerdict\"; the keys of \
+version 0.1.3 keep their meaning.", "Item"], Cell["Real inconsistency: a \
+constraint surface without real points, such as q^2 + 1 = 0, now halts the \
+reduction as inconsistent (option \"RealConsistency\").", "Item"], 
+        Cell["The paclet is renamed EChanLopez/BorderedFJReduction with \
+context EChanLopez`BorderedFJReduction`; Needs[\"BorderedFJReduction`\"] \
+still loads it.", "Item"], Cell["Reference pages for the 15 functions, a \
+guide page and a test suite with 28 verification tests; every reference page \
+includes at least one of Brown's mechanical systems with its figure.", 
+         "Item"]}, Open]], Cell[CellGroupData[
+       {Cell["Version 0.1.3 (August 2026)", "Section"], 
+        Cell["Candidate semantics for gauge halts (\"CandidateFound\"), \
+halting in the state, bordering rounds counted by \"IterationCount\", \
+constraint novelty by ideal membership with exact trigonometric embedding, \
+globally numbered multipliers and detection of variable-free inconsistent \
+constraints.", "Item"]}, Open]], Cell[CellGroupData[
+       {Cell["Related Guides", "TutorialMoreAboutSection"], 
+        Cell[TextData[ButtonBox["Bordered Faddeev\[Dash]Jackiw Reduction", 
+           BaseStyle -> "Link", ButtonData -> 
+            "paclet:EChanLopez/BorderedFJReduction/guide/BorderedFJReduction"]\
+], "TutorialMoreAbout"]}, Open]]}, Open]], 
+  Cell[CellGroupData[{Cell["Metadata", "MetadataSection"], 
+     Cell[CellGroupData[{Cell["Categorization", "CategorizationSection"], 
+        Cell["Tech Note", "Categorization", CellLabel -> "Entity Type"], 
+        Cell["EChanLopez/BorderedFJReduction", "Categorization", 
+         CellLabel -> "Paclet Name"], Cell["EChanLopez`BorderedFJReduction`", 
+         "Categorization", CellLabel -> "Context"], 
+        Cell["EChanLopez/BorderedFJReduction/tutorial/ReleaseNotes", 
+         "Categorization", CellLabel -> "URI"]}, Closed]]}, Open]]}, 
+ TaggingRules -> <|"Paclet" -> "EChanLopez/BorderedFJReduction"|>, 
+ StyleDefinitions -> FrontEnd`FileName[{"Wolfram"}, 
+   "TechNotePageStylesExt.nb", CharacterEncoding -> "UTF-8"]]

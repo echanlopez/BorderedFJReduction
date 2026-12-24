@@ -8,12 +8,43 @@ as far as applicable to research software.
 
 ---
 
-## [Unreleased]
+## [0.2.0] - 2026-12
+**GitHub Release:** v0.2.0 | **Paclet:** EChanLopez/BorderedFJReduction 0.2.0
+
+### Added
+- Gauge-chain layer based on E. Chan-López, *From Null Modes to Gauge Generators* (arXiv:2609.27966): `FaddeevJackiwLagrangian`, `BorderedKernelStructure`, `ReducedConstraintMatrix`, `FirstClassCombinations`, `GaugeChainAnalysis`, `NullModeClassification`, `ParameterStrata`, `StratifiedGaugeAnalysis`, `CanonicalCharge`, `WeaklyEqualQ`, `ConstraintIdealEqualQ`.
+- `BorderedFJMatrix` stores `"OriginalVariables"`, `"OriginalOneForm"`, `"Potential"` and `"PresymplecticMatrix"`, and decides candidate halts under `"GaugeVerdict"` (`"Gauge"`, `"NoGauge"`, `"NoTwoStepChain"`, `"Undecided"`, `"Inconsistent"`), with the full record under `"GaugeAnalysis"`.
+- Options `"RealConsistency"`, `"GaugeAnalysis"` and `"CanonicalPairs"` of `BorderedFJMatrix`.
+- Reference pages for all 15 functions, each with Basic Examples, Scope, Applications, Properties & Relations, Possible Issues and Neat Examples (and Options where the function has options); guide page, release notes and a test suite with 28 verification tests.
+- Figures of Brown's mechanical systems (compound spring, pendulum suspended from two springs, masses on a ring, four masses on a square, three pairs of pulleys, two pulleys and one mass) from the Wolfram Community notebook and arXiv:2609.27966, used in the reference pages, the worked examples notebook and the README.
 
 ### Changed
-- Internal refactor to improve clarity and maintainability of the symbolic reduction pipeline
+- Paclet renamed `EChanLopez/BorderedFJReduction` (context ``EChanLopez`BorderedFJReduction` ``); ``Needs["BorderedFJReduction`"]`` keeps working through a compatibility loader.
+- Real inconsistency: a constraint surface without real points (e.g. `q^2 + 1 = 0`) halts as `"Inconsistent"` even when `1` is not in the ideal.
+- `ToSubscript` keeps all trailing digits in one subscript (`y12` -> `Subscript[y, 12]`); names without trailing digits are returned unchanged. For one letter and one digit the result is that of 0.1.x.
+
+### Attribution
+- Authors of version 0.2.0: E. Chan-López and A. Martín-Ruiz. The contributions of J. M. Cabrera, J. M. Paulin Fuentes and E. Rimbey to versions 0.1.x are kept in the README as historical record.
+
+### Fixed
+- Ideal normal forms with coefficients rational in the parameters (e.g. Brown's pendulum suspended from two springs written from its mechanical Lagrangian) no longer trigger `Thread::tdlen` inside `PolynomialReduce`: parameter-only denominators are cleared before the reduction.
+- `NullModeClassification` returns empty `"Counts"` instead of a `Missing` value when no null mode is left.
+
+### Unchanged
+- All keys of 0.1.3 keep their meaning; `"GaugeSymmetry" -> "CandidateFound"` still denotes only a candidate.
 
 ---
+
+## [0.1.3] - 2026-08
+**GitHub Release:** v0.1.3 | **Paclet Version:** 0.1.3 | **DOI:** 10.5281/zenodo.22135003
+
+### Changed
+- Verdict vocabulary: `"GaugeSymmetry"` reports `"CandidateFound"` / `"NotCandidateFound"`; `"MatrixStatus"` reports `"GaugeCandidate"`.
+- Halting in the state, `"IterationCount"` counts bordering rounds, `"PassCount"` counts passes.
+- Constraint novelty by ideal membership (Gröbner normal forms, exact trigonometric embedding); globally numbered multipliers; detection of variable-free inconsistent constraints.
+
+---
+
 
 ## [0.1.2] - 2026-02-04
 **GitHub Release:** v0.1.2 | **Paclet Version:** 0.1.1

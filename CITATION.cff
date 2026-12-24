@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "BorderedFJReduction: A Symbolic Engine for the Faddeev-Jackiw Reduction as Constrained Matrix Bordering"
+version: 0.2.0
+doi: 10.5281/zenodo.18362979
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.18362979
+    description: Concept DOI (all versions)
+date-released: 2026-12-24
+license: MIT
+repository-code: "https://github.com/echanlopez/BorderedFJReduction"
+authors:
+  - family-names: "Chan-López"
+    given-names: "Ramón Eduardo"
+    orcid: "https://orcid.org/0009-0003-7712-7907"
+    affiliation: "SECIHTI-DACB-UJAT"
+keywords:
+  - Faddeev-Jackiw
+  - matrix bordering
+  - singular Lagrangian
+  - constrained systems
+  - gauge symmetry
+  - Wolfram Language
+preferred-citation:
+  type: article
+  title: "Matrix bordering structure of the Faddeev-Jackiw algorithm: kernel reduction and symbolic automation"
+  authors:
+    - family-names: "Chan-López"
+      given-names: "E."
+      orcid: "https://orcid.org/0009-0003-7712-7907"
+    - family-names: "Martín-Ruiz"
+      given-names: "A."
+      orcid: "https://orcid.org/0000-0001-5308-5448"
+    - family-names: "Cabrera"
+      given-names: "Jaime Manuel"
+    - family-names: "Paulin Fuentes"
+      given-names: "Jorge Mauricio"
+  journal: "The European Physical Journal Plus"
+  volume: 141
+  start: 932
+  year: 2026
+  doi: "10.1140/epjp/s13360-026-08146-x"
+references:
+  - type: article
+    title: "From Null Modes to Gauge Generators: A Bordered Faddeev-Jackiw Theory of Constraint Chains"
+    authors:
+      - family-names: "Chan-López"
+        given-names: "E."
+        orcid: "https://orcid.org/0009-0003-7712-7907"
+    year: 2026
+    url: "https://arxiv.org/abs/2609.27966"
