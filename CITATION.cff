@@ -2,8 +2,11 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "BorderedFJReduction: A Symbolic Engine for the Faddeev-Jackiw Reduction as Constrained Matrix Bordering"
 version: 0.2.0
-doi: 10.5281/zenodo.18362979
+doi: 10.5281/zenodo.25615692
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25615692
+    description: Version DOI (0.2.0)
   - type: doi
     value: 10.5281/zenodo.18362979
     description: Concept DOI (all versions)

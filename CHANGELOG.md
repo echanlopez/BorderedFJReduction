@@ -8,8 +8,8 @@ as far as applicable to research software.
 
 ---
 
-## [0.2.0] - 2026-12
-**GitHub Release:** v0.2.0 | **Paclet:** EChanLopez/BorderedFJReduction 0.2.0
+## [0.2.0] - 2026-12-24
+**GitHub Release:** v0.2.0 | **Paclet:** EChanLopez/BorderedFJReduction 0.2.0 | **DOI:** 10.5281/zenodo.25615692
 
 ### Added
 - Gauge-chain layer based on E. Chan-López, *From Null Modes to Gauge Generators* (arXiv:2609.27966): `FaddeevJackiwLagrangian`, `BorderedKernelStructure`, `ReducedConstraintMatrix`, `FirstClassCombinations`, `GaugeChainAnalysis`, `NullModeClassification`, `ParameterStrata`, `StratifiedGaugeAnalysis`, `CanonicalCharge`, `WeaklyEqualQ`, `ConstraintIdealEqualQ`.
