@@ -692,7 +692,8 @@ If you use this software in academic work, please cite the article, the gauge-ch
 - **Gauge-chain preprint:** https://arxiv.org/abs/2609.27966  
 - **Wolfram Language Paclet Repository:** https://resources.wolframcloud.com/PacletRepository/resources/EChanLopez/BorderedFJReduction/  
 - **Concept DOI (all software versions):** https://doi.org/10.5281/zenodo.18362979  
-- **Version-specific DOI (v0.2.0):** https://doi.org/10.5281/zenodo.25615692  
+- **Version-specific DOI (v0.3.0):** https://doi.org/10.5281/zenodo.25641904  
+- **Version-specific DOI (v0.2.0, superseded):** https://doi.org/10.5281/zenodo.25615692  
 - **Version-specific DOI (v0.1.3, superseded):** https://doi.org/10.5281/zenodo.22135003  
 - **Version-specific DOI (v0.1.2, superseded):** https://doi.org/10.5281/zenodo.18487436  
 - **Version-specific DOI (v0.1.1, superseded):** https://doi.org/10.5281/zenodo.18362980
@@ -744,7 +745,7 @@ ___
   version   = {0.3.0},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.18362979},
+  doi       = {10.5281/zenodo.25641904},
   url       = {https://github.com/echanlopez/BorderedFJReduction}
 }
 ```

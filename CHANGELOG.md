@@ -9,7 +9,7 @@ as far as applicable to research software.
 ---
 
 ## [0.3.0] - 2026-12-25
-**GitHub Release:** v0.3.0 | **Paclet:** EChanLopez/BorderedFJReduction 0.3.0 | **Wolfram Language Paclet Repository:** 1.1.0
+**GitHub Release:** v0.3.0 | **Paclet:** EChanLopez/BorderedFJReduction 0.3.0 | **DOI:** 10.5281/zenodo.25641904 | **Wolfram Language Paclet Repository:** 1.1.0
 
 Revision of the gauge-chain layer against the final manuscript of E. Chan-López, *From Null Modes to Gauge Generators* (arXiv:2609.27966).
 
