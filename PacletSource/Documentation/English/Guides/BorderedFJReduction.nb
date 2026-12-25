@@ -1,146 +1,146 @@
-Notebook[{Cell[CellGroupData[{Cell["Bordered Faddeev\[Dash]Jackiw Reduction", 
-      "GuideTitle"], Cell["BorderedFJReduction reduces singular first-order \
-Lagrangians by the iterative Faddeev\[Dash]Jackiw algorithm, formulated as a \
-geometrically constrained instance of matrix bordering, and keeps every \
-parameter of the model through the reduction. Version 0.2 adds the theory of \
-constraint chains: the residual kernel of the bordered matrix is decomposed \
-exactly, first-class combinations are separated from null directions tangent \
-to the constraint surface, and a null mode is accepted as a gauge generator \
-only when its two-step chain closes.", "GuideAbstract"]}, Open]], 
-  Cell[CellGroupData[{Cell["", "GuideFunctionsSection"], 
-     Cell[CellGroupData[{Cell["Reduction", "GuideFunctionsSubsection"], 
-        Cell[TextData[{Cell[BoxData[ButtonBox["BorderedFJMatrix", 
-              BaseStyle -> "Link", ButtonData -> 
-               "paclet:EChanLopez/BorderedFJReduction/ref/BorderedFJMatrix"]]\
-, "InlineGuideFunction", TaggingRules -> {"PageType" -> "Function"}], 
-           " \[LongDash] ", "iterative bordered reduction, with regular, \
-inconsistent and gauge verdicts"}], "GuideText"], 
-        Cell[TextData[{Cell[BoxData[ButtonBox["FaddeevJackiwLagrangian", 
-              BaseStyle -> "Link", ButtonData -> "paclet:EChanLopez/BorderedF\
-JReduction/ref/FaddeevJackiwLagrangian"]], "InlineGuideFunction", 
-            TaggingRules -> {"PageType" -> "Function"}], " \[LongDash] ", "fi\
-rst-order Faddeev\[Dash]Jackiw system from a Lagrangian quadratic in the \
-velocities"}], "GuideText"], Cell[TextData[
-          {Cell[BoxData[ButtonBox["FaddeevJackiwMatrix", BaseStyle -> "Link", 
-              ButtonData -> 
-               "paclet:EChanLopez/BorderedFJReduction/ref/FaddeevJackiwMatrix\
-"]], "InlineGuideFunction", TaggingRules -> {"PageType" -> "Function"}], 
-           " \[LongDash] ", "presymplectic matrix of a one-form"}], 
-         "GuideText"], Cell["\t", "GuideDelimiter"]}, Open]], 
-     Cell[CellGroupData[{Cell["Kernel and constraint algebra", 
-         "GuideFunctionsSubsection"], 
-        Cell[TextData[{Cell[BoxData[ButtonBox["BorderedKernelStructure", 
-              BaseStyle -> "Link", ButtonData -> "paclet:EChanLopez/BorderedF\
-JReduction/ref/BorderedKernelStructure"]], "InlineGuideFunction", 
-            TaggingRules -> {"PageType" -> "Function"}], " \[LongDash] ", 
-           "exact block structure and dimension of the bordered kernel"}], 
-         "GuideText"], Cell[TextData[
-          {Cell[BoxData[ButtonBox["ReducedConstraintMatrix", 
-              BaseStyle -> "Link", ButtonData -> "paclet:EChanLopez/BorderedF\
-JReduction/ref/ReducedConstraintMatrix"]], "InlineGuideFunction", 
-            TaggingRules -> {"PageType" -> "Function"}], " \[LongDash] ", 
-           "reduced Dirac matrix, Pfaffian and determinantal factorization"}]\
-, "GuideText"], Cell[TextData[{Cell[BoxData[ButtonBox[
-              "FirstClassCombinations", BaseStyle -> "Link", 
-              ButtonData -> "paclet:EChanLopez/BorderedFJReduction/ref/FirstC\
-lassCombinations"]], "InlineGuideFunction", TaggingRules -> 
-             {"PageType" -> "Function"}], " \[LongDash] ", 
-           "first-class combinations of the accumulated constraints"}], 
-         "GuideText"], Cell[TextData[
-          {Cell[BoxData[ButtonBox["NullModeClassification", BaseStyle -> 
-               "Link", ButtonData -> "paclet:EChanLopez/BorderedFJReduction/r\
-ef/NullModeClassification"]], "InlineGuideFunction", TaggingRules -> 
-             {"PageType" -> "Function"}], " \[LongDash] ", "strong, weak and \
-nonterminated null modes; real consistency of the constraint surface"}], 
-         "GuideText"], Cell["\t", "GuideDelimiter"]}, Open]], 
-     Cell[CellGroupData[{Cell["Gauge generators", 
-         "GuideFunctionsSubsection"], 
-        Cell[TextData[{Cell[BoxData[ButtonBox["GaugeChainAnalysis", 
-              BaseStyle -> "Link", ButtonData -> 
-               "paclet:EChanLopez/BorderedFJReduction/ref/GaugeChainAnalysis"]\
-], "InlineGuideFunction", TaggingRules -> {"PageType" -> "Function"}], 
-           " \[LongDash] ", 
-           "strong gauge directions and closure of two-step gauge chains"}], 
-         "GuideText"], Cell[TextData[
-          {Cell[BoxData[ButtonBox["CanonicalCharge", BaseStyle -> "Link", 
-              ButtonData -> 
-               "paclet:EChanLopez/BorderedFJReduction/ref/CanonicalCharge"]], 
-            "InlineGuideFunction", TaggingRules -> 
-             {"PageType" -> "Function"}], " \[LongDash] ", 
-           "canonical charge of a generator for declared Darboux pairs"}], 
-         "GuideText"], Cell["\t", "GuideDelimiter"]}, Open]], 
-     Cell[CellGroupData[{Cell["Parameters", "GuideFunctionsSubsection"], 
-        Cell[TextData[{Cell[BoxData[ButtonBox["ParameterStrata", 
-              BaseStyle -> "Link", ButtonData -> 
-               "paclet:EChanLopez/BorderedFJReduction/ref/ParameterStrata"]], 
-            "InlineGuideFunction", TaggingRules -> 
-             {"PageType" -> "Function"}], " \[LongDash] ", 
-           "critical parameter factors and their kinds"}], "GuideText"], 
-        Cell[TextData[{Cell[BoxData[ButtonBox["StratifiedGaugeAnalysis", 
-              BaseStyle -> "Link", ButtonData -> "paclet:EChanLopez/BorderedF\
-JReduction/ref/StratifiedGaugeAnalysis"]], "InlineGuideFunction", 
-            TaggingRules -> {"PageType" -> "Function"}], " \[LongDash] ", 
-           "reduction and gauge verdict on every stratum of the parameters"}]\
-, "GuideText"], Cell["\t", "GuideDelimiter"]}, Open]], 
-     Cell[CellGroupData[{Cell["Utilities", "GuideFunctionsSubsection"], 
-        Cell[TextData[{Cell[BoxData[ButtonBox["WeaklyEqualQ", 
-              BaseStyle -> "Link", ButtonData -> 
-               "paclet:EChanLopez/BorderedFJReduction/ref/WeaklyEqualQ"]], 
-            "InlineGuideFunction", TaggingRules -> 
-             {"PageType" -> "Function"}], " \[LongDash] ", 
-           "equality modulo the constraint ideal"}], "GuideText"], 
-        Cell[TextData[{Cell[BoxData[ButtonBox["ConstraintIdealEqualQ", 
-              BaseStyle -> "Link", ButtonData -> "paclet:EChanLopez/BorderedF\
-JReduction/ref/ConstraintIdealEqualQ"]], "InlineGuideFunction", 
-            TaggingRules -> {"PageType" -> "Function"}], " \[LongDash] ", 
-           "equality of constraint ideals"}], "GuideText"], 
-        Cell[TextData[{Cell[BoxData[ButtonBox["FJSymplecticFrame", 
-              BaseStyle -> "Link", ButtonData -> 
-               "paclet:EChanLopez/BorderedFJReduction/ref/FJSymplecticFrame"]]\
-, "InlineGuideFunction", TaggingRules -> {"PageType" -> "Function"}], 
-           " \[LongDash] ", "labeled display of the generalized brackets"}], 
-         "GuideText"], Cell[TextData[{Cell[BoxData[ButtonBox["ToSubscript", 
-              BaseStyle -> "Link", ButtonData -> 
-               "paclet:EChanLopez/BorderedFJReduction/ref/ToSubscript"]], 
-            "InlineGuideFunction", TaggingRules -> 
-             {"PageType" -> "Function"}], " \[LongDash] ", 
-           "subscripted variables for display"}], "GuideText"], 
-        Cell["\t", "GuideDelimiter"]}, Open]]}, Open]], 
-  Cell[CellGroupData[{Cell["Tech Notes", "GuideTutorialsSection"], 
-     Cell[TextData[ButtonBox["BorderedFJReduction Release Notes", 
-        BaseStyle -> "Link", ButtonData -> 
-         "paclet:EChanLopez/BorderedFJReduction/tutorial/ReleaseNotes"]], 
-      "GuideTutorial"]}, Open]], 
-  Cell[CellGroupData[{Cell["Related Links", "GuideRelatedLinksSection"], 
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{Cell[CellGroupData[{Cell["Bordered Faddeev\[Dash]Jackiw Reduction", "GuideTitle", 
+      ExpressionUUID -> "7c881ec6-1dbf-4044-b5af-afa46062c3ca"], Cell["BorderedFJReduction reduces singular first-order \
+Lagrangians by the iterative Faddeev\[Dash]Jackiw algorithm, formulated as a geometrically constrained instance of \
+matrix bordering, and keeps every parameter of the model through the reduction. It also implements the theory of \
+constraint chains: the residual kernel of the bordered matrix is decomposed exactly, first-class combinations are \
+separated from null directions tangent to the constraint surface, and a null mode is accepted as a gauge generator only \
+when its two-step chain closes.", "GuideAbstract", ExpressionUUID -> "f3dcfb49-1f76-bf4f-9bd0-7ff08a8bc1a3"]}, Open]], 
+  Cell[CellGroupData[{Cell["", "GuideFunctionsSection", ExpressionUUID -> "9bd8422d-6d63-f745-87fd-4ed734d930a0"], 
+     Cell[CellGroupData[{Cell["Reduction", "GuideFunctionsSubsection", ExpressionUUID -> 
+          "4f78856a-d6cf-524b-b16a-2a80bf0d6714"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["BorderedFJMatrix", BaseStyle -> "Link", ButtonData -> 
+               "paclet:EChanLopez/BorderedFJReduction/ref/BorderedFJMatrix"]], "InlineGuideFunction", 
+            TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> "0437163f-3871-454d-8db6-4e0765d365ea"], 
+           " \[LongDash] ", "iterative bordered reduction, with regular, inconsistent and gauge verdicts"}], 
+         "GuideText", ExpressionUUID -> "3e935309-2721-9d44-afdb-ce1ff76c9062"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["FaddeevJackiwLagrangian", BaseStyle -> "Link", 
+              ButtonData -> "paclet:EChanLopez/BorderedFJReduction/ref/FaddeevJackiwLagrangian"]], 
+            "InlineGuideFunction", TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> 
+             "24a74122-c327-b942-87bb-6e88ed01fffc"], " \[LongDash] ", 
+           "first-order Faddeev\[Dash]Jackiw system from a Lagrangian quadratic in the velocities"}], "GuideText", 
+         ExpressionUUID -> "586dcee5-ac98-1d48-907f-b82b6dfaff53"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["FaddeevJackiwMatrix", BaseStyle -> "Link", 
+              ButtonData -> "paclet:EChanLopez/BorderedFJReduction/ref/FaddeevJackiwMatrix"]], "InlineGuideFunction", 
+            TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> "e6fa2c93-07cc-734d-8c59-104f22547026"], 
+           " \[LongDash] ", "presymplectic matrix of a one-form"}], "GuideText", 
+         ExpressionUUID -> "d461aa72-aab5-9a4d-9d97-d384900a23ce"], Cell["\t", "GuideDelimiter", 
+         ExpressionUUID -> "6f88df8a-9475-874d-b230-971e49d3cdbd"]}, Open]], 
+     Cell[CellGroupData[{Cell["Kernel and constraint algebra", "GuideFunctionsSubsection", 
+         ExpressionUUID -> "1908f9f0-a167-3d42-8122-f735ae64b79a"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["BorderedKernelStructure", BaseStyle -> "Link", 
+              ButtonData -> "paclet:EChanLopez/BorderedFJReduction/ref/BorderedKernelStructure"]], 
+            "InlineGuideFunction", TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> 
+             "ebf4b37e-811f-0c41-bd26-7064d3b65284"], " \[LongDash] ", 
+           "exact block structure and dimension of the bordered kernel"}], "GuideText", 
+         ExpressionUUID -> "1a10b3da-5ff2-ac47-93d6-7777d8ee2806"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["ReducedConstraintMatrix", BaseStyle -> "Link", 
+              ButtonData -> "paclet:EChanLopez/BorderedFJReduction/ref/ReducedConstraintMatrix"]], 
+            "InlineGuideFunction", TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> 
+             "18672753-37ed-f641-8e96-1e1e4dbd33a8"], " \[LongDash] ", 
+           "reduced Dirac matrix, Pfaffian and determinantal factorization"}], "GuideText", 
+         ExpressionUUID -> "7ba2f43e-851f-d04e-be1d-6d2680078d61"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["FirstClassCombinations", BaseStyle -> "Link", 
+              ButtonData -> "paclet:EChanLopez/BorderedFJReduction/ref/FirstClassCombinations"]], 
+            "InlineGuideFunction", TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> 
+             "15d856d8-f504-8945-a616-747f65805ce1"], " \[LongDash] ", 
+           "first-class combinations of the accumulated constraints"}], "GuideText", 
+         ExpressionUUID -> "6ff7f5d4-bea0-9745-9c44-6342f2e51436"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["NullModeClassification", BaseStyle -> "Link", 
+              ButtonData -> "paclet:EChanLopez/BorderedFJReduction/ref/NullModeClassification"]], 
+            "InlineGuideFunction", TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> 
+             "8f64cc6d-cf13-6142-805f-f24519cc7dab"], " \[LongDash] ", 
+           "strong, weak and nonterminated null modes; real consistency of the constraint surface"}], "GuideText", 
+         ExpressionUUID -> "0232ed03-a4f0-694e-bda5-c1bfd63f709f"], Cell["\t", "GuideDelimiter", 
+         ExpressionUUID -> "7560855e-07e1-f743-8baf-1fa1f7859f23"]}, Open]], 
+     Cell[CellGroupData[{Cell["Gauge generators", "GuideFunctionsSubsection", ExpressionUUID -> 
+          "110541d5-34eb-d84d-b58d-e4a9a5420268"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["GaugeChainAnalysis", BaseStyle -> "Link", 
+              ButtonData -> "paclet:EChanLopez/BorderedFJReduction/ref/GaugeChainAnalysis"]], "InlineGuideFunction", 
+            TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> "850af3c6-ec39-1d4f-b566-4083467e58b8"], 
+           " \[LongDash] ", "strong gauge directions and closure of two-step gauge chains"}], "GuideText", 
+         ExpressionUUID -> "f80bfed1-24c3-f542-9429-18e7b95c6540"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["CanonicalCharge", BaseStyle -> "Link", ButtonData -> 
+               "paclet:EChanLopez/BorderedFJReduction/ref/CanonicalCharge"]], "InlineGuideFunction", 
+            TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> "6a7a4c47-4119-c242-ba9f-f43528306c06"], 
+           " \[LongDash] ", "canonical charge of a generator for declared Darboux pairs"}], "GuideText", 
+         ExpressionUUID -> "1399642b-a581-2c4c-8ea2-f38928237742"], Cell["\t", "GuideDelimiter", 
+         ExpressionUUID -> "92f1c048-3d13-784c-b5ef-343c285ecfd1"]}, Open]], 
+     Cell[CellGroupData[{Cell["Parameters", "GuideFunctionsSubsection", ExpressionUUID -> 
+          "07865160-ace7-e94b-86ec-d94fd36794a3"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["ParameterStrata", BaseStyle -> "Link", ButtonData -> 
+               "paclet:EChanLopez/BorderedFJReduction/ref/ParameterStrata"]], "InlineGuideFunction", 
+            TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> "bc01838a-9e3b-2245-a417-01d5fd0e957e"], 
+           " \[LongDash] ", "critical parameter factors and their kinds"}], "GuideText", 
+         ExpressionUUID -> "3f04e582-49cb-7340-8147-dba5372c746b"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["StratifiedGaugeAnalysis", BaseStyle -> "Link", 
+              ButtonData -> "paclet:EChanLopez/BorderedFJReduction/ref/StratifiedGaugeAnalysis"]], 
+            "InlineGuideFunction", TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> 
+             "f6eba73c-d9e4-9343-88f6-84641a15655c"], " \[LongDash] ", 
+           "reduction and gauge verdict on every stratum of the parameters"}], "GuideText", 
+         ExpressionUUID -> "bfa0a58b-b475-2a4c-9966-262e6b971d49"], Cell["\t", "GuideDelimiter", 
+         ExpressionUUID -> "5f546ba1-4cdb-9e4c-976b-12fbd7aeec2d"]}, Open]], 
+     Cell[CellGroupData[{Cell["Utilities", "GuideFunctionsSubsection", ExpressionUUID -> 
+          "a328131b-5106-544b-bc2e-c125c1f0ddc6"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["WeaklyEqualQ", BaseStyle -> "Link", ButtonData -> 
+               "paclet:EChanLopez/BorderedFJReduction/ref/WeaklyEqualQ"]], "InlineGuideFunction", 
+            TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> "43e33e92-7359-a845-aeba-080ecc2185d9"], 
+           " \[LongDash] ", "equality modulo the constraint ideal"}], "GuideText", 
+         ExpressionUUID -> "2994b6d4-8171-5c4e-ae7d-0d66fcb51c02"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["ConstraintIdealEqualQ", BaseStyle -> "Link", 
+              ButtonData -> "paclet:EChanLopez/BorderedFJReduction/ref/ConstraintIdealEqualQ"]], "InlineGuideFunction", 
+            TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> "3ea7d7ac-0a49-cd4b-81ee-9a9f7dfdc6c5"], 
+           " \[LongDash] ", "equality of constraint ideals"}], "GuideText", ExpressionUUID -> 
+          "0effd581-9696-c245-8430-1261af8346d2"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["FJSymplecticFrame", BaseStyle -> "Link", ButtonData -> 
+               "paclet:EChanLopez/BorderedFJReduction/ref/FJSymplecticFrame"]], "InlineGuideFunction", 
+            TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> "13034710-4af0-574c-87cb-a7e072ff3ece"], 
+           " \[LongDash] ", "labeled display of the generalized brackets"}], "GuideText", 
+         ExpressionUUID -> "4f3b9350-9932-d740-91c5-acb1c91511e8"], 
+        Cell[TextData[{Cell[BoxData[ButtonBox["ToSubscript", BaseStyle -> "Link", ButtonData -> 
+               "paclet:EChanLopez/BorderedFJReduction/ref/ToSubscript"]], "InlineGuideFunction", 
+            TaggingRules -> {"PageType" -> "Function"}, ExpressionUUID -> "53a5df35-de4c-9944-b6ff-6ce54cbee1b5"], 
+           " \[LongDash] ", "subscripted variables for display"}], "GuideText", ExpressionUUID -> 
+          "f0eb3e18-c89c-5f4b-bf75-0dfd1fd63e8a"], Cell["\t", "GuideDelimiter", ExpressionUUID -> 
+          "07f7dac1-8d54-cd47-8a8a-e7f78462166f"]}, Open]]}, Open]], 
+  Cell[CellGroupData[{Cell["Tech Notes", "GuideTutorialsSection", ExpressionUUID -> 
+       "7ab213cb-d0ce-544e-8bb8-9549a587a512"], Cell[TextData[ButtonBox["BorderedFJReduction Release Notes", 
+        BaseStyle -> "Link", ButtonData -> "paclet:EChanLopez/BorderedFJReduction/tutorial/ReleaseNotes"]], 
+      "GuideTutorial", ExpressionUUID -> "7cc81d82-84a1-1f44-8058-639cc95215d5"]}, Open]], 
+  Cell[CellGroupData[{Cell["Related Links", "GuideRelatedLinksSection", 
+      ExpressionUUID -> "4dac162e-40a7-f64d-8ea0-b0746891650a"], 
+     Cell[TextData[ButtonBox["From Null Modes to Gauge Generators (arXiv:2609.27966)", BaseStyle -> "Hyperlink", 
+        ButtonData -> {URL["https://arxiv.org/abs/2609.27966"], None}]], "GuideRelatedLinks", 
+      ExpressionUUID -> "407ff4b3-baca-884e-9559-64bf0dfee966"], 
      Cell[TextData[ButtonBox[
-        "From Null Modes to Gauge Generators (arXiv:2609.27966)", 
-        BaseStyle -> "Hyperlink", ButtonData -> 
-         {URL["https://arxiv.org/abs/2609.27966"], None}]], 
-      "GuideRelatedLinks"], Cell[TextData[ButtonBox["Matrix bordering \
-structure of the Faddeev\[Dash]Jackiw algorithm (Eur. Phys. J. Plus 141, \
-932)", BaseStyle -> "Hyperlink", ButtonData -> 
-         {URL["https://doi.org/10.1140/epjp/s13360-026-08146-x"], None}]], 
-      "GuideRelatedLinks"], Cell[TextData[ButtonBox["GitHub repository", 
-        BaseStyle -> "Hyperlink", ButtonData -> 
-         {URL["https://github.com/echanlopez/BorderedFJReduction"], None}]], 
-      "GuideRelatedLinks"]}, Open]], 
-  Cell[CellGroupData[{Cell["Metadata", "MetadataSection"], 
-     Cell[TextData[{"New in: ", Cell["0.1", "HistoryData", 
-         CellTags -> "New"], " | Modified in: ", Cell["0.2", "HistoryData", 
-         CellTags -> "Modified"], " | Obsolete in: ", 
-        Cell[" ", "HistoryData", CellTags -> "Obsolete"], " | Excised in: ", 
-        Cell[" ", "HistoryData", CellTags -> "Excised"]}], "History"], 
-     Cell[CellGroupData[{Cell["Categorization", "CategorizationSection"], 
-        Cell["Guide", "Categorization", CellLabel -> "Entity Type"], 
-        Cell["EChanLopez/BorderedFJReduction", "Categorization", 
-         CellLabel -> "Paclet Name"], Cell["EChanLopez`BorderedFJReduction`", 
-         "Categorization", CellLabel -> "Context"], 
-        Cell["EChanLopez/BorderedFJReduction/guide/BorderedFJReduction", 
-         "Categorization", CellLabel -> "URI"]}, Closed]], 
-     Cell[CellGroupData[{Cell["Keywords", "KeywordsSection"], 
-        Cell["Faddeev-Jackiw", "Keywords"], Cell["gauge generators", 
-         "Keywords"], Cell["matrix bordering", "Keywords"]}, Closed]]}, 
-    Open]]}, TaggingRules -> 
-  <|"Paclet" -> "EChanLopez/BorderedFJReduction"|>, 
- StyleDefinitions -> FrontEnd`FileName[{"Wolfram"}, "GuidePageStylesExt.nb", 
-   CharacterEncoding -> "UTF-8"]]
+        "Matrix bordering structure of the Faddeev\[Dash]Jackiw algorithm (Eur. Phys. J. Plus 141, 932)", 
+        BaseStyle -> "Hyperlink", ButtonData -> {URL["https://doi.org/10.1140/epjp/s13360-026-08146-x"], None}]], 
+      "GuideRelatedLinks", ExpressionUUID -> "ee7c7633-486b-9846-8a45-ec7d2bf24378"], 
+     Cell[TextData[ButtonBox["GitHub repository", BaseStyle -> "Hyperlink", 
+        ButtonData -> {URL["https://github.com/echanlopez/BorderedFJReduction"], None}]], "GuideRelatedLinks", 
+      ExpressionUUID -> "cf9f8bb3-a393-084a-85f5-2c263c826fb2"]}, Open]], 
+  Cell[CellGroupData[{Cell["Metadata", "MetadataSection", ExpressionUUID -> "37295b5e-de71-8a4d-b438-74680dbc77b5"], 
+     Cell[TextData[{"New in: ", Cell["0.1", "HistoryData", CellTags -> "New", ExpressionUUID -> 
+          "ea5994ea-cefc-4544-80b5-d44cc2a507f6"], " | Modified in: ", Cell["0.2", "HistoryData", 
+         CellTags -> "Modified", ExpressionUUID -> "af216b8a-a00c-8144-88f1-e1a56b28c114"], " | Obsolete in: ", 
+        Cell[" ", "HistoryData", CellTags -> "Obsolete", ExpressionUUID -> "dee9b41f-54be-4248-8b53-0402794dbd49"], 
+        " | Excised in: ", Cell[" ", "HistoryData", CellTags -> "Excised", ExpressionUUID -> 
+          "c27f10c3-5987-864b-828b-e088cf3f0a6c"]}], "History", ExpressionUUID -> 
+       "649e104a-87a7-c44e-bf1c-95d68e5723ab"], 
+     Cell[CellGroupData[{Cell["Categorization", "CategorizationSection", ExpressionUUID -> 
+          "8e4003ca-3d21-704c-a7b5-167c9270c374"], Cell["Guide", "Categorization", CellLabel -> "Entity Type", 
+         ExpressionUUID -> "83725dee-6dfc-e145-89d3-61b375cbdf44"], Cell["EChanLopez/BorderedFJReduction", 
+         "Categorization", CellLabel -> "Paclet Name", ExpressionUUID -> "9080a474-ae8d-9a41-8cca-25b8b79b41ee"], 
+        Cell["EChanLopez`BorderedFJReduction`", "Categorization", CellLabel -> "Context", 
+         ExpressionUUID -> "e4f8b47d-6f3a-cf42-8069-958d39368bda"], 
+        Cell["EChanLopez/BorderedFJReduction/guide/BorderedFJReduction", "Categorization", CellLabel -> "URI", 
+         ExpressionUUID -> "7acb9bfb-92b1-3342-a68d-09bfb12ab711"]}, Closed]], 
+     Cell[CellGroupData[{Cell["Keywords", "KeywordsSection", ExpressionUUID -> "20ee2b7b-16b0-174d-87f1-bdb2defcf5e8"], 
+        Cell["Faddeev-Jackiw", "Keywords", ExpressionUUID -> "6e96321c-21f5-444c-bd09-9a43f1f879f9"], 
+        Cell["gauge generators", "Keywords", ExpressionUUID -> "85fb1228-e0e4-5941-821a-263e4e8c4db8"], 
+        Cell["matrix bordering", "Keywords", ExpressionUUID -> "37930901-1bc0-c54a-a1a2-8f0bbac9c0d8"]}, Closed]]}, 
+    Open]]}, TaggingRules -> <|"Paclet" -> "EChanLopez/BorderedFJReduction"|>, 
+ FrontEndVersion -> "15.0 para Microsoft Windows (64-bit) (July 2, 2026)", 
+ StyleDefinitions -> FrontEnd`FileName[{"Wolfram"}, "GuidePageStylesExt.nb", CharacterEncoding -> "UTF-8"], 
+ ExpressionUUID -> "9cec4205-d76c-3948-9e56-df7c6a94eabf"]

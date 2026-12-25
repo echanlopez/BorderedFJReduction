@@ -1,6 +1,6 @@
 (* ::Package:: *)
 
-(* Tests of the paclet EChanLopez/BorderedFJReduction 0.2.0.  Run with
+(* Tests of the paclet EChanLopez/BorderedFJReduction 0.2.1.  Run with
    TestReport["BorderedFJReduction.wlt"] in a fresh kernel.  Theorem and
    equation numbers refer to E. Chan-Lopez, "From Null Modes to Gauge
    Generators: a bordered Faddeev-Jackiw theory of constraint chains",

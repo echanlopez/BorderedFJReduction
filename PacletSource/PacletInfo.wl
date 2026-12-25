@@ -2,7 +2,7 @@ PacletObject[
   <|
     "Name" -> "EChanLopez/BorderedFJReduction",
     "PublisherID" -> "EChanLopez",
-    "Version" -> "0.2.0",
+    "Version" -> "0.2.1",
     "WolframVersion" -> "14.0+",
     "PrimaryContext" -> "EChanLopez`BorderedFJReduction`",
     "Description" -> "Symbolic Faddeev\[Dash]Jackiw reduction through constrained matrix bordering and gauge-chain analysis",

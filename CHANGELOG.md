@@ -8,6 +8,24 @@ as far as applicable to research software.
 
 ---
 
+## [0.2.1] - 2026-12-24
+**GitHub Release:** v0.2.1 | **Paclet:** EChanLopez/BorderedFJReduction 0.2.1 | **Wolfram Language Paclet Repository:** 1.0.2
+
+Documentation release. The code, the options and the results are those of 0.2.0.
+
+### Added
+- Installation from the [Wolfram Language Paclet Repository](https://resources.wolframcloud.com/PacletRepository/resources/EChanLopez/BorderedFJReduction/) with `PacletInstall["EChanLopez/BorderedFJReduction"]`, and the table of equivalent version numbers in the README.
+
+### Fixed
+- Formulas of the reference pages, among them the chain identity in `GaugeChainAnalysis`, the Pfaffian in `ReducedConstraintMatrix`, the one-forms in `FaddeevJackiwMatrix` and the condition on the constraint ideal in `NullModeClassification`.
+- Examples in which the text and the output did not agree: a form that is not closed (`CanonicalCharge`), a parameter without strata (`ParameterStrata`), the trailing digits of a name (`ToSubscript`), and the captions of several examples in `FirstClassCombinations`, `FJSymplecticFrame`, `NullModeClassification`, `StratifiedGaugeAnalysis`, `BorderedKernelStructure` and `BorderedFJMatrix`.
+- Authors of the worked examples notebook, in agreement with the attribution of version 0.2.0.
+
+### Changed
+- Formulas are stored as typeset mathematics, so that the pages read the same in the desktop and on the web; function names inside the notes are links.
+
+---
+
 ## [0.2.0] - 2026-12-24
 **GitHub Release:** v0.2.0 | **Paclet:** EChanLopez/BorderedFJReduction 0.2.0 | **DOI:** 10.5281/zenodo.25615692
 

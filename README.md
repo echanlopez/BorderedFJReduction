@@ -1,4 +1,5 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18362979.svg)](https://doi.org/10.5281/zenodo.18362979)
+[![Wolfram Paclet Repository](https://img.shields.io/badge/Wolfram%20Paclet%20Repository-EChanLopez%2FBorderedFJReduction-dd1100.svg)](https://resources.wolframcloud.com/PacletRepository/resources/EChanLopez/BorderedFJReduction/)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Release](https://img.shields.io/github/v/release/echanlopez/BorderedFJReduction)
 ![Wolfram Language](https://img.shields.io/badge/Wolfram%20Language-14.0%2B-red.svg)
@@ -131,6 +132,7 @@ ___
 
 - [🔧 Minimum Requirements](#-minimum-requirements)
 - [🚀 Installation](#-installation)
+- [🛠️ What's New in v0.2.1](#️-whats-new-in-v021)
 - [🆕 What's New in v0.2.0](#-whats-new-in-v020)
 - [🧪 Basic Usage](#-basic-usage)
 - [🧭 Gauge Analysis](#-gauge-analysis)
@@ -154,29 +156,51 @@ ___
 - Tested on Windows, macOS and Linux
 
 ## 🚀 Installation
-### Option 1: Install directly from GitHub (recommended)
+### Option 1: Install from the Wolfram Language Paclet Repository (recommended)
+
+The paclet is published in the [Wolfram Language Paclet Repository](https://resources.wolframcloud.com/PacletRepository/resources/EChanLopez/BorderedFJReduction/), with the reference pages, the guide and the release notes online:
 
 ```mathematica
-PacletInstall[
-  "https://github.com/echanlopez/BorderedFJReduction/releases/download/v0.2.0/EChanLopez__BorderedFJReduction-0.2.0.paclet",
-  ForceVersionInstall -> True
-]
+PacletInstall["EChanLopez/BorderedFJReduction"]
 ```
+
 Then load the package:
 
 ```mathematica
 Needs["EChanLopez`BorderedFJReduction`"]
 ```
 
-Notebooks written for 0.1.x keep working: ``Needs["BorderedFJReduction`"]`` loads the same package through a compatibility loader.
-
-### Option 2: Local installation (development)
+### Option 2: Install the release from GitHub
 
 ```mathematica
-PacletInstall["/path/to/EChanLopez__BorderedFJReduction-0.2.0.paclet"]
+PacletInstall[
+  "https://github.com/echanlopez/BorderedFJReduction/releases/download/v0.2.1/EChanLopez__BorderedFJReduction-0.2.1.paclet",
+  ForceVersionInstall -> True
+]
 ```
 
+This edition also includes a compatibility loader: in notebooks written for 0.1.x, ``Needs["BorderedFJReduction`"]`` loads the same package. With the edition of the Paclet Repository, change that line to ``Needs["EChanLopez`BorderedFJReduction`"]``.
+
+### Option 3: Local installation (development)
+
+```mathematica
+PacletInstall["/path/to/EChanLopez__BorderedFJReduction-0.2.1.paclet"]
+```
+
+### Version numbers
+
+The Paclet Repository has its own numbering, which starts at 1.0.0 with the first version published there. The code is the same in all of these versions; the later ones correct the documentation.
+
+| GitHub and Zenodo | Wolfram Language Paclet Repository |
+|---|---|
+| v0.2.0 | 1.0.0, 1.0.1 |
+| v0.2.1 | 1.0.2 |
+
 > **Note:** From version 0.2.0 the paclet is named `EChanLopez/BorderedFJReduction`, with context ``EChanLopez`BorderedFJReduction` ``, as required by the Wolfram Language Paclet Repository. Every key of the 0.1.3 result keeps its meaning.
+
+## 🛠️ What's New in v0.2.1
+
+Documentation release: the code, the options and the results are those of version 0.2.0. The formulas and several examples of the reference pages are corrected, every example has been evaluated again against its printed output, and the paclet is available from the Wolfram Language Paclet Repository.
 
 ## 🆕 What's New in v0.2.0
 
@@ -494,6 +518,7 @@ ___
 > E. Chan–López, [arXiv:2609.27966](https://arxiv.org/abs/2609.27966) [math-ph] (2026).
 
 The executable reproduction of the reported reductions and gauge verdicts is in the `Examples` directory.
+
 ___
 
 ## 👥 Authors' Contributions Statement
@@ -564,6 +589,7 @@ If you use this software in academic work, please cite the article, the gauge-ch
 
 - **Article DOI (Eur. Phys. J. Plus 141, 932 (2026)):** https://doi.org/10.1140/epjp/s13360-026-08146-x  
 - **Gauge-chain preprint:** https://arxiv.org/abs/2609.27966  
+- **Wolfram Language Paclet Repository:** https://resources.wolframcloud.com/PacletRepository/resources/EChanLopez/BorderedFJReduction/  
 - **Concept DOI (all software versions):** https://doi.org/10.5281/zenodo.18362979  
 - **Version-specific DOI (v0.2.0, recommended):** https://doi.org/10.5281/zenodo.25615692  
 - **Version-specific DOI (v0.1.3, superseded):** https://doi.org/10.5281/zenodo.22135003  

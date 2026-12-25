@@ -35,6 +35,7 @@ This checklist must be completed before creating a new release or tag.
 - [ ] `PacletSource/Tests/BorderedFJReduction.wlt` passes in a fresh kernel
 - [ ] `Examples/BorderedFJReduction_Examples.nb` evaluates cleanly
 - [ ] Every reference page evaluates without unexpected messages
+- [ ] Every example gives its printed output, and its caption describes that output
 
 ---
 
@@ -54,16 +55,16 @@ This checklist must be completed before creating a new release or tag.
 
 ---
 
-## Attribution (v0.2.0)
+## Attribution (v0.2.x)
 
-- [ ] `README.md`: contributions statement of v0.2.0, with the 0.1.x contributions as historical record
+- [ ] `README.md`: contributions statement of v0.2.x, with the 0.1.x contributions as historical record
 - [ ] `PacletInfo.wl` and `ResourceDefinition.nb`: creators E. Chan-López and A. Martín-Ruiz only
 - [ ] `.zenodo.json`: creator Ramón Eduardo Chan López, contributor José Alberto Martín Ruiz (`Researcher`)
 - [ ] Authorship of the EPJ Plus article and of the gauge-chain preprint unchanged wherever they are cited
 
 ---
 
-## Zenodo (v0.2.0)
+## Zenodo
 
 Before the GitHub release is published:
 
@@ -73,13 +74,13 @@ Before the GitHub release is published:
 
 On the Zenodo record:
 
-- [ ] Resource type Software, version `0.2.0`, license MIT, open access
+- [ ] Resource type Software, version equal to the release tag, license MIT, open access
 - [ ] Creator and contributor as above, with their ORCID iDs
 - [ ] Related works: doi:10.1140/epjp/s13360-026-08146-x and arXiv:2609.27966, both as *is supplement to*
-- [ ] The record is a new version under the concept DOI 10.5281/zenodo.18362979, next to v0.1.3 (10.5281/zenodo.22135003)
+- [ ] The record is a new version under the concept DOI 10.5281/zenodo.18362979
 
 After publication:
 
-- [ ] The version DOI resolves to v0.2.0 and the concept DOI resolves to the latest version
+- [ ] The version DOI resolves to the new release and the concept DOI resolves to the latest version
 - [ ] Version DOI added to `README.md`, `CHANGELOG.md` and `CITATION.cff` in a commit after the tag (the tag is not moved)
-- [ ] GitHub release, Zenodo record and Wolfram Paclet Repository metadata all identify v0.2.0
+- [ ] The table of equivalent versions in `README.md` lists the GitHub release and the version in the Wolfram Paclet Repository

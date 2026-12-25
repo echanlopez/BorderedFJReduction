@@ -5,7 +5,7 @@
 (* :Authors: E. Chan-Lopez, A. Martin-Ruiz *)
 (* :History: J. M. Cabrera and J. M. Paulin Fuentes contributed review and
              editing to versions 0.1.x *)
-(* :Version: 0.2.0 *)
+(* :Version: 0.2.1 *)
 (* :Wolfram Language Version: 14.0+ *)
 (* :Summary:
      Symbolic engine for the Faddeev-Jackiw reduction of singular
