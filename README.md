@@ -225,7 +225,7 @@ Theorem 4.4 of the manuscript says that, under four hypotheses, nothing else is 
 | `"TwoConstraints"` | $s \neq 0$ on $\varphi = 0$ | $w\cdot p$ and $\varphi$, second class | $n-1$ |
 | `"FourConstraints"` | $s = 0$ on $\varphi = 0$ | the previous two, $\chi = \lbrace\varphi, H\rbrace$ and $\psi = \lbrace\chi, H\rbrace$, second class | $n-2$ |
 
-In the last two cases no gauge transformation exists, whatever its length. The function returns the case, the constraints, the parameters for which each case holds, and the state of every hypothesis:
+In the last two cases every gauge transformation, whatever its length, is trivial: it vanishes on solutions. The function returns the case, the constraints, the parameters for which each case holds, and the state of every hypothesis:
 
 ```mathematica
 MasslessMotionAnalysis[m/2 (x1' + x2')^2 + m g (x1 + x2) - k1/2 (x1 - l1)^2 - k2/2 (x2 - l2)^2,
