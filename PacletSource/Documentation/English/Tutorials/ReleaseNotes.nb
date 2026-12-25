@@ -1,41 +1,273 @@
 (* Content-type: application/vnd.wolfram.mathematica *)
 
-Notebook[{Cell[CellGroupData[{Cell["BorderedFJReduction Release Notes", "Title"], 
-     Cell["This page records the changes between consecutive versions of the paclet. The source code, the change log \
-and the archived releases are also available in the GitHub repository and on Zenodo.", "Text"], 
-     Cell[CellGroupData[{Cell["Version 0.2.1 (December 2026)", "Section"], Cell["Documentation release, equivalent to \
-version 1.0.2 in the Wolfram Language Paclet Repository. The code, the options and the results are those of version \
-0.2.0.", "Text"], Cell["Corrected formulas in the reference pages, among them the chain identity in GaugeChainAnalysis, \
-the Pfaffian in ReducedConstraintMatrix and the one-forms in FaddeevJackiwMatrix.", "Item"], 
-        Cell["Corrected examples in which the text and the output did not agree, among them a form that is not closed \
-in CanonicalCharge and a parameter without strata in ParameterStrata.", "Item"], 
-        Cell[
-         "Every formula is stored as typeset mathematics, and the property names inside the text share its baseline.", 
-         "Item"], Cell["The worked examples notebook carries the authors of version 0.2 and installs the paclet from \
-the Wolfram Language Paclet Repository.", "Item"]}, Open]], 
-     Cell[CellGroupData[{Cell["Version 0.2.0 (December 2026)", "Section"], Cell["Gauge-chain layer, based on E. \
-Chan-L\[OAcute]pez, From Null Modes to Gauge Generators (arXiv:2609.27966). A null mode of the bordered matrix is no \
-longer read as a gauge generator: it is accepted only when its two-step chain closes.", "Text"], 
-        Cell["New functions FaddeevJackiwLagrangian, BorderedKernelStructure, ReducedConstraintMatrix, \
-FirstClassCombinations, GaugeChainAnalysis, NullModeClassification, ParameterStrata, StratifiedGaugeAnalysis, \
-CanonicalCharge, WeaklyEqualQ and ConstraintIdealEqualQ.", "Item"], Cell["BorderedFJMatrix stores the original \
-one-form, potential and presymplectic matrix, and decides the gauge character of a candidate halt under the new \
-property \"GaugeVerdict\"; the keys of version 0.1.3 keep their meaning.", "Item"], Cell["Real inconsistency: a \
-constraint surface without real points, such as q^2 + 1 = 0, now halts the reduction as inconsistent (option \
-\"RealConsistency\").", "Item"], Cell["The paclet is renamed EChanLopez/BorderedFJReduction with context \
-EChanLopez`BorderedFJReduction`; Needs[\"BorderedFJReduction`\"] still loads it.", "Item"], 
-        Cell["Reference pages for the 15 functions, a guide page and a test suite with 28 verification tests; every \
-reference page includes at least one of Brown's mechanical systems with its figure.", "Item"]}, Open]], 
-     Cell[CellGroupData[{Cell["Version 0.1.3 (August 2026)", "Section"], Cell["Candidate semantics for gauge halts \
-(\"CandidateFound\"), halting in the state, bordering rounds counted by \"IterationCount\", constraint novelty by ideal \
-membership with exact trigonometric embedding, globally numbered multipliers and detection of variable-free \
-inconsistent constraints.", "Item"]}, Open]], Cell[CellGroupData[{Cell["Related Guides", "TutorialMoreAboutSection"], 
-        Cell[TextData[ButtonBox["Bordered Faddeev\[Dash]Jackiw Reduction", BaseStyle -> "Link", 
-           ButtonData -> "paclet:EChanLopez/BorderedFJReduction/guide/BorderedFJReduction"]], "TutorialMoreAbout"]}, 
-       Open]]}, Open]], Cell[CellGroupData[{Cell["Metadata", "MetadataSection"], 
-     Cell[CellGroupData[{Cell["Categorization", "CategorizationSection"], Cell["Tech Note", "Categorization", 
-         CellLabel -> "Entity Type"], Cell["EChanLopez/BorderedFJReduction", "Categorization", 
-         CellLabel -> "Paclet Name"], Cell["EChanLopez`BorderedFJReduction`", "Categorization", 
-         CellLabel -> "Context"], Cell["EChanLopez/BorderedFJReduction/tutorial/ReleaseNotes", "Categorization", 
-         CellLabel -> "URI"]}, Closed]]}, Open]]}, TaggingRules -> <|"Paclet" -> "EChanLopez/BorderedFJReduction"|>, 
- StyleDefinitions -> FrontEnd`FileName[{"Wolfram"}, "TechNotePageStylesExt.nb", CharacterEncoding -> "UTF-8"]]
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     11787,        264]
+NotebookOptionsPosition[      8062,        202]
+NotebookOutlinePosition[      8528,        218]
+CellTagsIndexPosition[      8485,        215]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["BorderedFJReduction Release Notes", "Title",ExpressionUUID->"a7ef627e-4a47-db4d-9eb9-b5f43bc223be"],
+
+Cell["\<\
+This page records the changes between consecutive versions of the paclet. The \
+source code, the change log and the archived releases are also available in \
+the GitHub repository and on Zenodo.\
+\>", "Text",ExpressionUUID->"38aa7949-7695-6d40-9208-d5aed1d52718"],
+
+Cell[CellGroupData[{
+
+Cell["Version 0.3.0 (December 2026)", "Section",ExpressionUUID->"0685685d-a0e6-344b-893d-bb1678879a89"],
+
+Cell["\<\
+Revision of the gauge-chain layer against the final manuscript of From Null \
+Modes to Gauge Generators (arXiv:2609.27966). Equivalent to version 1.1.0 in \
+the Wolfram Language Paclet Repository.\
+\>", "Text",ExpressionUUID->"fd59979c-e6e6-c040-b4ea-03597f4e7a8b"],
+
+Cell["\<\
+New function MasslessMotionAnalysis: for a mechanical Lagrangian with one \
+massless motion it decides between a gauge freedom, two second-class \
+constraints and four, gives the complete chain, and tests the hypotheses of \
+the theorem.\
+\>", "Item",ExpressionUUID->"dad60187-fea8-1844-99e6-d810bbae6eda"],
+
+Cell["\<\
+Ranks on the constraint surface: the new property \"SurfaceRank\" compares \
+the rank of the reduced matrix on the surface with its generic value. A \
+negative verdict is no longer given when the rank drops on the whole surface \
+or on a component of it; the verdict is then \"Undecided\". Earlier versions \
+gave \"NoGauge\" for some systems with a gauge symmetry.\
+\>", "Item",ExpressionUUID->"8f0a10b2-f750-f146-aed6-48f28dedcbe7"],
+
+Cell["\<\
+ReducedConstraintMatrix decides \"SecondClassQ\" from the determinant of the \
+reduced matrix for any number of constraints; earlier versions gave False \
+when the number of constraints differed from the number of null directions.\
+\>", "Item",ExpressionUUID->"a29521a4-be3d-b549-948b-fe38595a3a4f"],
+
+Cell["\<\
+FirstClassCombinations gives the completion of each combination by \
+null-direction constraints and says which combinations are first class \
+without it.\
+\>", "Item",ExpressionUUID->"85e76794-c717-7d4a-b999-eec01bda2144"],
+
+Cell["\<\
+GaugeChainAnalysis computes the obstruction class in a ring in which the \
+kernel frame generates the null vectors, and reports the factor inverted \
+under \"LocalizedAt\".\
+\>", "Item",ExpressionUUID->"5eaa69fe-2bc4-5e40-8bfa-9bfc4c6d725c"],
+
+Cell["\<\
+Figures of the manuscript in the worked examples notebook and in the README; \
+16 reference pages and 44 verification tests.\
+\>", "Item",ExpressionUUID->"08a9990e-abd9-0a4d-928d-04144ca33f46"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Version 0.2.1 (December 2026)", "Section",ExpressionUUID->"d6fe17ab-b1ff-2c4d-99a7-4ee2b076238c"],
+
+Cell["\<\
+Documentation release, equivalent to version 1.0.2 in the Wolfram Language \
+Paclet Repository. The code, the options and the results are those of version \
+0.2.0.\
+\>", "Text",ExpressionUUID->"2f74155a-9099-854f-b414-5503b4f36af0"],
+
+Cell["\<\
+Corrected formulas in the reference pages, among them the chain identity in \
+GaugeChainAnalysis, the Pfaffian in ReducedConstraintMatrix and the one-forms \
+in FaddeevJackiwMatrix.\
+\>", "Item",ExpressionUUID->"7173c9d9-9b62-5048-a49c-79e9ec8d52b8"],
+
+Cell["\<\
+Corrected examples in which the text and the output did not agree, among them \
+a form that is not closed in CanonicalCharge and a parameter without strata \
+in ParameterStrata.\
+\>", "Item",ExpressionUUID->"8855feb4-f953-b047-a5eb-f85730fc52da"],
+
+Cell["\<\
+Every formula is stored as typeset mathematics, and the property names inside \
+the text share its baseline.\
+\>", "Item",ExpressionUUID->"0567cc1b-b3a3-ee4c-b867-ed54ea6c9806"],
+
+Cell["\<\
+The worked examples notebook carries the authors of version 0.2 and installs \
+the paclet from the Wolfram Language Paclet Repository.\
+\>", "Item",ExpressionUUID->"70aa1dd4-9787-7640-b90f-2c0257282c6e"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Version 0.2.0 (December 2026)", "Section",ExpressionUUID->"2f52fd9e-5306-034e-b4da-b42304d53f4b"],
+
+Cell["\<\
+Gauge-chain layer, based on E. Chan-L\[OAcute]pez, From Null Modes to Gauge \
+Generators (arXiv:2609.27966). A null mode of the bordered matrix is no \
+longer read as a gauge generator: it is accepted only when its two-step chain \
+closes.\
+\>", "Text",ExpressionUUID->"dcb93ecb-cf3f-c248-bab6-924cc86ccdf2"],
+
+Cell["\<\
+New functions FaddeevJackiwLagrangian, BorderedKernelStructure, \
+ReducedConstraintMatrix, FirstClassCombinations, GaugeChainAnalysis, \
+NullModeClassification, ParameterStrata, StratifiedGaugeAnalysis, \
+CanonicalCharge, WeaklyEqualQ and ConstraintIdealEqualQ.\
+\>", "Item",ExpressionUUID->"15b99214-bb55-204a-99ac-98bca041ccf6"],
+
+Cell["\<\
+BorderedFJMatrix stores the original one-form, potential and presymplectic \
+matrix, and decides the gauge character of a candidate halt under the new \
+property \"GaugeVerdict\"; the keys of version 0.1.3 keep their meaning.\
+\>", "Item",ExpressionUUID->"f2091b16-9776-9348-aef0-abc14c6d2f00"],
+
+Cell["\<\
+Real inconsistency: a constraint surface without real points, such as q^2 + 1 \
+= 0, now halts the reduction as inconsistent (option \"RealConsistency\").\
+\>", "Item",ExpressionUUID->"8d13b34f-2a38-d142-ae50-7186fe9ff50b"],
+
+Cell["\<\
+The paclet is renamed EChanLopez/BorderedFJReduction with context \
+EChanLopez`BorderedFJReduction`; Needs[\"BorderedFJReduction`\"] still loads \
+it.\
+\>", "Item",ExpressionUUID->"d037923e-c466-3f4f-a2b3-03432f5b52a5"],
+
+Cell["\<\
+Reference pages for the 15 functions, a guide page and a test suite with 28 \
+verification tests; every reference page includes at least one of Brown's \
+mechanical systems with its figure.\
+\>", "Item",ExpressionUUID->"9b55d618-232b-1f4b-abc3-8c06ccdfa404"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Version 0.1.3 (August 2026)", "Section",ExpressionUUID->"a05d7519-f46b-c246-990d-640b32dc02ab"],
+
+Cell["\<\
+Candidate semantics for gauge halts (\"CandidateFound\"), halting in the \
+state, bordering rounds counted by \"IterationCount\", constraint novelty by \
+ideal membership with exact trigonometric embedding, globally numbered \
+multipliers and detection of variable-free inconsistent constraints.\
+\>", "Item",ExpressionUUID->"c8b54f86-e38f-8a42-8003-a1f193d22f21"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Related Guides", "TutorialMoreAboutSection",ExpressionUUID->"df812a60-8da3-e848-a7b1-2ef87c82be78"],
+
+Cell[TextData[ButtonBox["Bordered Faddeev\[Dash]Jackiw Reduction",
+ BaseStyle->"Link",
+ ButtonData->
+  "paclet:EChanLopez/BorderedFJReduction/guide/BorderedFJReduction"]], \
+"TutorialMoreAbout",ExpressionUUID->"80c2f565-57a8-c64d-91b1-9913b7e10a5c"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Metadata", "MetadataSection",ExpressionUUID->"f8bbb834-fc5e-4d46-bd1f-23006108d430"],
+
+Cell[CellGroupData[{
+
+Cell["Categorization", "CategorizationSection",ExpressionUUID->"70b260f0-c560-de48-b0ee-245cfbbf9108"],
+
+Cell["Tech Note", "Categorization",
+ CellLabel->
+  "Entity Type",ExpressionUUID->"29dbdbf5-ff93-5e4a-b373-c5e118642a22"],
+
+Cell["EChanLopez/BorderedFJReduction", "Categorization",
+ CellLabel->
+  "Paclet Name",ExpressionUUID->"6f3144d3-e455-c24f-8a31-a84617fcb3c6"],
+
+Cell["EChanLopez`BorderedFJReduction`", "Categorization",
+ CellLabel->"Context",ExpressionUUID->"63b69bdb-dc1c-c740-beb0-a900c708e81a"],
+
+Cell["EChanLopez/BorderedFJReduction/tutorial/ReleaseNotes", "Categorization",
+ CellLabel->"URI",ExpressionUUID->"806e1aa8-a573-cc4c-ad23-a6235e39fa10"]
+}, Closed]]
+}, Open  ]]
+},
+TaggingRules-><|"Paclet" -> "EChanLopez/BorderedFJReduction"|>,
+FrontEndVersion->"15.0 para Microsoft Windows (64-bit) (July 2, 2026)",
+StyleDefinitions->FrontEnd`FileName[{"Wolfram"}, "TechNotePageStylesExt.nb", 
+  CharacterEncoding -> "UTF-8"],
+ExpressionUUID->"9cec4205-d76c-3948-9e56-df7c6a94eabf"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 105, 0, 70, "Title",ExpressionUUID->"a7ef627e-4a47-db4d-9eb9-b5f43bc223be"],
+Cell[684, 24, 277, 4, 70, "Text",ExpressionUUID->"38aa7949-7695-6d40-9208-d5aed1d52718"],
+Cell[CellGroupData[{
+Cell[982, 32, 103, 0, 70, "Section",ExpressionUUID->"0685685d-a0e6-344b-893d-bb1678879a89"],
+Cell[1088, 34, 279, 4, 70, "Text",ExpressionUUID->"fd59979c-e6e6-c040-b4ea-03597f4e7a8b"],
+Cell[1366, 40, 321, 5, 70, "Item",ExpressionUUID->"dad60187-fea8-1844-99e6-d810bbae6eda"],
+Cell[1685, 47, 450, 6, 70, "Item",ExpressionUUID->"8f0a10b2-f750-f146-aed6-48f28dedcbe7"],
+Cell[2132, 55, 313, 4, 70, "Item",ExpressionUUID->"a29521a4-be3d-b549-948b-fe38595a3a4f"],
+Cell[2444, 61, 236, 4, 70, "Item",ExpressionUUID->"85e76794-c717-7d4a-b999-eec01bda2144"],
+Cell[2679, 67, 255, 4, 70, "Item",ExpressionUUID->"5eaa69fe-2bc4-5e40-8bfa-9bfc4c6d725c"],
+Cell[2933, 73, 206, 3, 70, "Item",ExpressionUUID->"08a9990e-abd9-0a4d-928d-04144ca33f46"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3173, 81, 103, 0, 70, "Section",ExpressionUUID->"d6fe17ab-b1ff-2c4d-99a7-4ee2b076238c"],
+Cell[3279, 83, 246, 4, 70, "Text",ExpressionUUID->"2f74155a-9099-854f-b414-5503b4f36af0"],
+Cell[3524, 89, 264, 4, 70, "Item",ExpressionUUID->"7173c9d9-9b62-5048-a49c-79e9ec8d52b8"],
+Cell[3787, 95, 260, 4, 70, "Item",ExpressionUUID->"8855feb4-f953-b047-a5eb-f85730fc52da"],
+Cell[4046, 101, 190, 3, 70, "Item",ExpressionUUID->"0567cc1b-b3a3-ee4c-b867-ed54ea6c9806"],
+Cell[4236, 106, 216, 3, 70, "Item",ExpressionUUID->"70aa1dd4-9787-7640-b90f-2c0257282c6e"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4486, 114, 103, 0, 70, "Section",ExpressionUUID->"2f52fd9e-5306-034e-b4da-b42304d53f4b"],
+Cell[4592, 116, 323, 5, 70, "Text",ExpressionUUID->"dcb93ecb-cf3f-c248-bab6-924cc86ccdf2"],
+Cell[4913, 123, 345, 5, 70, "Item",ExpressionUUID->"15b99214-bb55-204a-99ac-98bca041ccf6"],
+Cell[5256, 130, 308, 4, 70, "Item",ExpressionUUID->"f2091b16-9776-9348-aef0-abc14c6d2f00"],
+Cell[5563, 136, 236, 3, 70, "Item",ExpressionUUID->"8d13b34f-2a38-d142-ae50-7186fe9ff50b"],
+Cell[5799, 141, 233, 4, 70, "Item",ExpressionUUID->"d037923e-c466-3f4f-a2b3-03432f5b52a5"],
+Cell[6031, 147, 272, 4, 70, "Item",ExpressionUUID->"9b55d618-232b-1f4b-abc3-8c06ccdfa404"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6336, 156, 101, 0, 70, "Section",ExpressionUUID->"a05d7519-f46b-c246-990d-640b32dc02ab"],
+Cell[6440, 158, 379, 5, 70, "Item",ExpressionUUID->"c8b54f86-e38f-8a42-8003-a1f193d22f21"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6851, 168, 105, 0, 70, "TutorialMoreAboutSection",ExpressionUUID->"df812a60-8da3-e848-a7b1-2ef87c82be78"],
+Cell[6959, 170, 253, 4, 70, "TutorialMoreAbout",ExpressionUUID->"80c2f565-57a8-c64d-91b1-9913b7e10a5c"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[7257, 180, 90, 0, 70, "MetadataSection",ExpressionUUID->"f8bbb834-fc5e-4d46-bd1f-23006108d430"],
+Cell[CellGroupData[{
+Cell[7372, 184, 102, 0, 70, "CategorizationSection",ExpressionUUID->"70b260f0-c560-de48-b0ee-245cfbbf9108"],
+Cell[7477, 186, 122, 2, 70, "Categorization",ExpressionUUID->"29dbdbf5-ff93-5e4a-b373-c5e118642a22"],
+Cell[7600, 190, 143, 2, 70, "Categorization",ExpressionUUID->"6f3144d3-e455-c24f-8a31-a84617fcb3c6"],
+Cell[7744, 194, 136, 1, 70, "Categorization",ExpressionUUID->"63b69bdb-dc1c-c740-beb0-a900c708e81a"],
+Cell[7882, 197, 153, 1, 70, "Categorization",ExpressionUUID->"806e1aa8-a573-cc4c-ad23-a6235e39fa10"]
+}, Closed]]
+}, Open  ]]
+}
+]
+*)
+
+(* End of internal cache information *)

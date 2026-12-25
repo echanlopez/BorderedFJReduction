@@ -8,6 +8,30 @@ as far as applicable to research software.
 
 ---
 
+## [0.3.0] - 2026-12-25
+**GitHub Release:** v0.3.0 | **Paclet:** EChanLopez/BorderedFJReduction 0.3.0 | **Wolfram Language Paclet Repository:** 1.1.0
+
+Revision of the gauge-chain layer against the final manuscript of E. Chan-López, *From Null Modes to Gauge Generators* (arXiv:2609.27966).
+
+### Fixed
+- `BorderedFJMatrix` and `GaugeChainAnalysis` reported `"NoGauge"` from ranks computed at a generic point, also when the rank drops on the whole constraint surface or on a component of it. For example, `L = z'^2/2 - (x y)^2/2` has a gauge symmetry and was reported as `"NoGauge"`. The verdict is now `"Undecided"` in those cases, with the message `BorderedFJMatrix::degsurf`.
+- `ReducedConstraintMatrix`: `"SecondClassQ"` was `False` whenever the number of constraints differed from the number of null directions, also when the reduced matrix is invertible.
+- `GaugeChainAnalysis`: the obstruction class was computed in the polynomial ring also when the kernel frame does not generate the null vectors over it.
+- `FaddeevJackiwLagrangian` gave an internal `Dot` message for a regular velocity Hessian; it now issues its own message `reg`.
+- Statements of the README and of the reference pages about the first-class count and about the ideal used in the closure criterion.
+
+### Added
+- `MasslessMotionAnalysis`: for a mechanical Lagrangian with one massless motion it decides between a gauge freedom, two second-class constraints and four (Theorems 4.3 and 4.4), gives the complete chain, its bracket determinant, the degrees of freedom and the parameters of each case, and tests the hypotheses (A1) to (A4) by quantifier elimination over the reals. Reference page with examples in every section.
+- `"SurfaceRank"` in `BorderedFJMatrix`, `GaugeChainAnalysis` and `ReducedConstraintMatrix`.
+- `"Completions"` and `"FirstClassAlone"` in `FirstClassCombinations`; `"LocalizedAt"` in `GaugeChainAnalysis`.
+- Sixteen verification tests (44 in total); the tests of 0.2.x pass, with the count of public symbols updated.
+- Figures of the manuscript in the worked examples notebook and in the README (`assets/figures`), and new examples in five reference pages.
+
+### Changed
+- Numbers of theorems, sections and equations in the source, the tests and the README refer to the revised manuscript.
+
+---
+
 ## [0.2.1] - 2026-12-24
 **GitHub Release:** v0.2.1 | **Paclet:** EChanLopez/BorderedFJReduction 0.2.1 | **Wolfram Language Paclet Repository:** 1.0.2
 

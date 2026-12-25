@@ -55,9 +55,9 @@ This checklist must be completed before creating a new release or tag.
 
 ---
 
-## Attribution (v0.2.x)
+## Attribution (v0.2.x and later)
 
-- [ ] `README.md`: contributions statement of v0.2.x, with the 0.1.x contributions as historical record
+- [ ] `README.md`: contributions statement of v0.2.0 and later, with the 0.1.x contributions as historical record
 - [ ] `PacletInfo.wl` and `ResourceDefinition.nb`: creators E. Chan-López and A. Martín-Ruiz only
 - [ ] `.zenodo.json`: creator Ramón Eduardo Chan López, contributor José Alberto Martín Ruiz (`Researcher`)
 - [ ] Authorship of the EPJ Plus article and of the gauge-chain preprint unchanged wherever they are cited
