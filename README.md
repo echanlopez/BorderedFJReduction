@@ -1,5 +1,5 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18362979.svg)](https://doi.org/10.5281/zenodo.18362979)
-[![Wolfram Paclet Repository](https://img.shields.io/badge/Wolfram%20Paclet%20Repository-EChanLopez%2FBorderedFJReduction-dd1100.svg)](https://resources.wolframcloud.com/PacletRepository/resources/EChanLopez/BorderedFJReduction/)
+[![Wolfram Paclet Repository](https://img.shields.io/badge/Wolfram%20Paclet%20Repository-EChanLopez%2FBorderedFJReduction-dd1100.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB2aWV3Qm94PSIwIDAgMTYgMTYiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZD0iTTguMiAxNS40N1Y4LjExbDEuNTktLjkyIDQuNzgtMi43NnY3LjM2Wk0xLjQyIDQuNDMgNi4yMSA3LjJsMS42LjkydjcuMzZMMS40MyAxMS44Wk04IC40Mmw2LjM3IDMuNjhMOS42IDYuODYgOCA3Ljc4bC0xLjYtLjkyTDEuNjQgNC4xWm02Ljg2IDMuNUw4LjEuMDNhLjIuMiAwIDAgMC0uMiAwbC02Ljc2IDMuOWEuMi4yIDAgMCAwLS4xLjE4djcuOGMwIC4wNy4wNC4xNC4xLjE3bDYuNzYgMy45YS4yLjIgMCAwIDAgLjIgMGw2Ljc2LTMuOWEuMi4yIDAgMCAwIC4xLS4xN1Y0LjFhLjIuMiAwIDAgMC0uMS0uMTciIGZpbGw9IiNmNTgxMzQiLz48cGF0aCBkPSJtMS45OCA1LjM4IDUuMjggMy4wNXY2LjFsLTUuMjgtMy4wNVoiIGZpbGw9IiM4ZWFjY2YiLz48cGF0aCBkPSJNMTQuMDIgNS4zOHY2LjFsLTUuMjggMy4wNXYtNi4xWiIgZmlsbD0iI2E5Y2Q5MiIvPjxwYXRoIGQ9Im04IDEuMDUgNS4yOCAzLjA1TDggNy4xNSAyLjcyIDQuMVoiIGZpbGw9IiNiMDk3Y2YiLz48L3N2Zz4%3D)](https://resources.wolframcloud.com/PacletRepository/resources/EChanLopez/BorderedFJReduction/)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Release](https://img.shields.io/github/v/release/echanlopez/BorderedFJReduction)
 ![Wolfram Language](https://img.shields.io/badge/Wolfram%20Language-14.0%2B-red.svg)
@@ -9,6 +9,11 @@
 <p align="center"> <img src="assets/hero.png" alt="Long exposure of the gauge motion of Brown's four masses: the corners of the square move, the masses stay at rest" width="100%"/> </p>
 
 <p align="center"><i>A gauge symmetry, seen as a long exposure. The four rods of Brown's square turn about their masses as ρ(t) runs over its values: the corners move with alternating signs, the masses and their springs stay at rest.</i></p>
+
+<p align="center">
+  <a href="https://resources.wolframcloud.com/PacletRepository/resources/EChanLopez/BorderedFJReduction/"><img src="https://www.wolframcloud.com/obj/resourcesystem/webresources/PacletRepository/5.0.0/favicon/apple-touch-icon.png" alt="Wolfram Language Paclet Repository" width="64"></a><br>
+  <b>Published in the <a href="https://resources.wolframcloud.com/PacletRepository/resources/EChanLopez/BorderedFJReduction/">Wolfram Language Paclet Repository</a></b>
+</p>
 
 Matrix bordering structure of the Faddeev-Jackiw algorithm: kernel reduction, symbolic automation and gauge-chain analysis.
 
