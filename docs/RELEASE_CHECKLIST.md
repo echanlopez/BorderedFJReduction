@@ -9,6 +9,7 @@ This checklist must be completed before creating a new release or tag.
 - [ ] Version number updated in `PacletSource/PacletInfo.wl`
 - [ ] Version number matches the intended release tag
 - [ ] `CHANGELOG.md`, `CITATION.cff` and `.zenodo.json` updated
+- [ ] `AFFILIATIONS.md`: a row for the new release; no affiliations in `README.md`, `CITATION.cff`, `.zenodo.json` or the release notes
 
 ---
 

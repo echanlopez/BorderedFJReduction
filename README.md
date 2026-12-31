@@ -645,6 +645,8 @@ The initial development and earlier releases of BorderedFJReduction (versions 0.
 
 These historical contributions are acknowledged as part of the project's development record and do not imply participation in the development or maintenance of version 0.2.0 or later.
 
+The affiliations of the authors at the time of each release are recorded in [`AFFILIATIONS.md`](AFFILIATIONS.md).
+
 ___
 
 ## 🔮 Future Directions
